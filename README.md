@@ -95,7 +95,6 @@ cargo lambda deploy
 ## Companion to
 
 - **Specialization umbrella:** [paiml/rust-de-specialization](https://github.com/paiml/rust-de-specialization)
-- **Course catalog (course-studio):** [paiml/course-studio](https://github.com/paiml/course-studio)
 - **Course slot:** c6 — Rust Serverless Data Engineering (replaces "DuckDB with Rust")
 
 ## License
